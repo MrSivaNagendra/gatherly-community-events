@@ -12,6 +12,7 @@
     "start": "npm.cmd start --prefix server",
     "seed": "npm.cmd run seed --prefix server",
     "seed:more": "npm.cmd run seed:more --prefix server",
+    "migrate:atlas": "npm.cmd run migrate:atlas --prefix server",
     "install:all": "npm.cmd install --prefix server && npm.cmd install --prefix client"
   },
   "keywords": [],
