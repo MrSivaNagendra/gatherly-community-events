@@ -5,6 +5,7 @@
   "main": "server.js",
   "scripts": {
     "dev": "nodemon server.js",
+    "build": "node -e \"console.log('Express API requires no compile step')\"",
     "start": "node server.js",
     "test": "jest --runInBand",
     "seed": "node seed.js",
