@@ -1,0 +1,24 @@
+{
+  "name": "community-event-management-platform",
+  "version": "1.0.0",
+  "description": "Full-stack community event management platform",
+  "private": true,
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c green,cyan \"npm.cmd run dev --prefix server\" \"npm.cmd run dev --prefix client\"",
+    "build": "npm.cmd run build --prefix client",
+    "start": "npm.cmd start --prefix server",
+    "seed": "npm.cmd run seed --prefix server",
+    "seed:more": "npm.cmd run seed:more --prefix server",
+    "install:all": "npm.cmd install --prefix server && npm.cmd install --prefix client"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^10.0.3"
+  }
+}

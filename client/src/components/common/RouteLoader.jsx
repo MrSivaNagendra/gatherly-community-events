@@ -1,0 +1,2 @@
+import { useEffect, useState } from 'react'; import { useLocation } from 'react-router-dom'; import BrandLoader from './BrandLoader';
+export default function RouteLoader() { const { pathname } = useLocation(); const [active, setActive] = useState(true); useEffect(() => { setActive(true); const timer = setTimeout(() => setActive(false), 420); return () => clearTimeout(timer); }, [pathname]); return active ? <BrandLoader overlay message="Opening your next experience..."/> : null; }

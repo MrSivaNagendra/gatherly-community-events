@@ -1,0 +1,13 @@
+node_modules/
+client/node_modules/
+server/node_modules/
+.env
+client/.env
+server/.env
+server/uploads/events/*
+server/uploads/profiles/*
+client/dist/
+coverage/
+*.log
+.DS_Store
+.vscode/settings.json

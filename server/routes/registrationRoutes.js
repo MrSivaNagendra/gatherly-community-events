@@ -1,0 +1,2 @@
+const router = require('express').Router(); const c = require('../controllers/registrationController'); const { protect, allowRoles } = require('../middleware/authMiddleware');
+router.get('/mine', protect, allowRoles('participant'), c.mine); router.get('/:eventId/export', protect, allowRoles('organizer'), c.exportAttendees); router.patch('/:registrationId/attendance', protect, allowRoles('organizer'), c.markAttendance); module.exports = router;
